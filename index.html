@@ -1,16 +1,105 @@
-<!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Мій перший сайт на GitHub Pages</title>
+    <title>Моє портфоліо</title>
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #e0f2fe; color: #0369a1; }
-        h1 { font-size: 2.5rem; }
-        p { font-size: 1.2rem; }
+        * {
+            box-sizing: border-box;
+        }
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 12px;
+            font-family: Tahoma, sans-serif;
+            background-color: #fff0f5;
+        }
+        .top-block {
+            height: 10%;
+            background-color: #ffb6c1;
+            border: 2px solid #8b4513;
+            border-radius: 6px;
+            padding: 14px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: #4a2511;
+            margin-bottom: 12px;
+        }
+        .content-block {
+            height: 80%;
+            background-color: #fffacd;
+            border: 2px solid #8b4513;
+            border-radius: 6px;
+            padding: 14px;
+            margin-bottom: 12px;
+        }
+        table {
+            width: 100%;
+            height: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            background-color: #ffe4e1;
+        }
+        td {
+            border: 2px solid #8b4513;
+            padding: 10px;
+            vertical-align: top;
+            word-wrap: break-word;
+            color: #2b2b2b;
+        }
+        .accent-cell {
+            background-color: #fff8dc;
+        }
+        .img-cell {
+            width: 22%;
+            text-align: center;
+            background-color: #ffd1dc;
+        }
+        .img-cell img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #8b4513;
+            border-radius: 4px;
+        }
+        .bottom-block {
+            height: 8%;
+            background-color: #ffb6c1;
+            border: 2px solid #8b4513;
+            border-radius: 6px;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            color: #4a2511;
+        }
     </style>
 </head>
 <body>
-    <h1>Привіт, світ! 🚀</h1>
-    <p>Мій сайт успішно опубліковано на GitHub Pages!</p>
+    <div class="top-block">
+        Моє портфоліо
+    </div>
+    <div class="content-block">
+        <table>
+            <tr>
+                <td>1</td>
+                <td class="accent-cell">2</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td colspan="3" class="accent-cell">4</td>
+            </tr>
+            <tr>
+                <td class="img-cell">
+                    <img src="IMG_1266.jpeg" alt="Фото" width="100%">
+                </td>
+                <td colspan="2">
+                    Опис або контент тут
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div class="bottom-block">
+        Дата оновлення: 07.12.2026
+    </div>
 </body>
 </html>
+
