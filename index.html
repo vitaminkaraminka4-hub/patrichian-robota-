@@ -3,21 +3,16 @@
     <meta charset="UTF-8">
     <title>Моє портфоліо</title>
     <style>
-        * {
-            box-sizing: border-box;
-        }
-        html, body {
-            min-height: 100%;
+        body {
             margin: 0;
-            padding: 12px;
+            padding: 15px;
             font-family: Tahoma, sans-serif;
             background-color: #fff0f5;
         }
-        .top-block {
+        .shapka {
             background-color: #ffb6c1;
             border: 2px solid #8b4513;
-            border-radius: 6px;
-            padding: 14px;
+            padding: 15px;
             text-align: center;
             font-size: 24px;
             font-weight: bold;
@@ -29,57 +24,46 @@
             margin-bottom: 12px;
         }
         .menu a {
-            display: inline-block;
             background-color: #ffd1dc;
             color: #4a2511;
             text-decoration: none;
-            padding: 8px 16px;
+            padding: 8px 15px;
             margin: 0 5px;
             border: 2px solid #8b4513;
-            border-radius: 6px;
             font-weight: bold;
         }
-        .menu a:hover {
-            background-color: #fff8dc;
-        }
-        .content-block {
+        .osnova {
             background-color: #fffacd;
             border: 2px solid #8b4513;
-            border-radius: 6px;
-            padding: 14px;
+            padding: 15px;
             margin-bottom: 12px;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            table-layout: fixed;
             background-color: #ffe4e1;
         }
         td {
             border: 2px solid #8b4513;
             padding: 10px;
             vertical-align: top;
-            word-wrap: break-word;
             color: #2b2b2b;
         }
-        .accent-cell {
+        .svetlo {
             background-color: #fff8dc;
         }
-        .img-cell {
+        .foto {
             width: 22%;
             text-align: center;
             background-color: #ffd1dc;
         }
-        .img-cell img {
-            max-width: 100%;
-            height: auto;
+        .foto img {
+            width: 100%;
             border: 2px solid #8b4513;
-            border-radius: 4px;
         }
-        .bottom-block {
+        .pidval {
             background-color: #ffb6c1;
             border: 2px solid #8b4513;
-            border-radius: 6px;
             padding: 10px;
             text-align: center;
             font-weight: bold;
@@ -88,39 +72,40 @@
     </style>
 </head>
 <body>
-    <div class="top-block">
+
+    <div class="shapka">
         Моє портфоліо
     </div>
 
     <div class="menu">
         <a href="index.html">Головна</a>
-        <a href="page2.html">Мої захоплення</a>
+        <a href="mysoul.html">Мої захоплення</a>
     </div>
 
-    <div class="content-block">
+    <div class="osnova">
         <table>
             <tr>
-                <td>
+                <td width="33%">
                     <b>Цитата №1:</b><br><br>
                     «Єдиний спосіб робити велику роботу — любити те, що ти робиш.» — <i>Стів Джобс</i>
                 </td>
-                <td class="accent-cell">
+                <td width="33%" class="svetlo">
                     <b>Цитата №2:</b><br><br>
                     «Успіх — це сума маленьких зусиль, що повторюються день у день.» — <i>Роберт Кольєр</i>
                 </td>
-                <td>
+                <td width="34%">
                     <b>Цитата №3:</b><br><br>
                     «Майбутнє належить тим, хто вірить у красу своєї мрії.» — <i>Елеонора Рузвельт</i>
                 </td>
             </tr>
             <tr>
-                <td colspan="3" class="accent-cell">
+                <td colspan="3" class="svetlo">
                     <b>Моє життєве кредо:</b> «Завжди йти вперед, навчатися новому та бачити натхнення у кожному дні!»
                 </td>
             </tr>
             <tr>
-                <td class="img-cell">
-                    <img src="IMG_1266.jpeg" alt="Фото" width="100%">
+                <td class="foto">
+                    <img src="IMG_1266.jpeg" alt="Моє фото">
                 </td>
                 <td colspan="2">
                     <b>Про мене:</b><br><br>
@@ -130,11 +115,9 @@
         </table>
     </div>
 
-    <div class="bottom-block">
+    <div class="pidval">
         Дата оновлення: 15.12.2026
-    </ div>
+    </div>
+
 </body>
 </html>
-
-
-    
